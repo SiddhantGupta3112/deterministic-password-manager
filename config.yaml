@@ -1,0 +1,96 @@
+4_digit_pin:
+  digits: true
+  forbidden_chars: []
+  history_depth: 5
+  length: 4
+  lowercase: false
+  max_alpha_sequence: null
+  max_digit_sequence: 1
+  secret_type: pin
+  special: false
+  special_chars: ''
+  uppercase: false
+banking_policy:
+  digits: true
+  forbidden_chars:
+  - ' '
+  - /
+  - \
+  - ''''
+  - '"'
+  - '`'
+  history_depth: 10
+  length: 12
+  lowercase: true
+  max_alpha_sequence: 3
+  max_digit_sequence: 3
+  secret_type: password
+  special: true
+  special_chars: '@#$*'
+  uppercase: true
+default_policy:
+  digits: true
+  forbidden_chars: []
+  history_depth: 5
+  length: 16
+  lowercase: true
+  max_alpha_sequence: null
+  max_digit_sequence: null
+  secret_type: password
+  special: true
+  special_chars: '!@#$%^&*'
+  uppercase: true
+high_security_policy:
+  digits: true
+  forbidden_chars: []
+  history_depth: 1
+  length: 32
+  lowercase: true
+  max_alpha_sequence: null
+  max_digit_sequence: null
+  secret_type: password
+  special: true
+  special_chars: '!@#$%^&*()_+-=[]{}|;:,.<>?'
+  uppercase: true
+legacy_policy:
+  digits: true
+  forbidden_chars:
+  - '%'
+  - '&'
+  - <
+  - '>'
+  - ;
+  - '-'
+  history_depth: 3
+  length: 8
+  lowercase: true
+  max_alpha_sequence: null
+  max_digit_sequence: null
+  secret_type: password
+  special: true
+  special_chars: '!@#'
+  uppercase: true
+pin_policy:
+  digits: true
+  forbidden_chars: []
+  history_depth: 5
+  length: 6
+  lowercase: false
+  max_alpha_sequence: null
+  max_digit_sequence: 2
+  secret_type: pin
+  special: false
+  special_chars: ''
+  uppercase: false
+policy_test:
+  digits: true
+  forbidden_chars: []
+  history_depth: 5
+  length: 16
+  lowercase: true
+  max_alpha_sequence: null
+  max_digit_sequence: null
+  secret_type: password
+  special: true
+  special_chars: '!@#$%^&*'
+  uppercase: false

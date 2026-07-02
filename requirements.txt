@@ -1,0 +1,7 @@
+argon2-cffi
+click
+cryptography
+pydantic
+PyYAML
+questionary
+pyperclip
